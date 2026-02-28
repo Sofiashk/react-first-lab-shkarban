@@ -1,0 +1,16 @@
+.main {
+  text-align: center;
+  padding: 40px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #5485ac;
+  border: none;
+  color: rgb(243, 241, 241);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #7b98b0;
+}
